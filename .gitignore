@@ -216,3 +216,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# 自定义过滤大文件
+data/*.csv
+model/
+*.cache
+__pycache__/
+*.pyc
+Thumbs.db
